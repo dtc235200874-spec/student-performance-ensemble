@@ -1,0 +1,12 @@
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
+*.py[cod]
+.ipynb_checkpoints/
+data/active_dataset.csv
+
+# Trained model artifacts — regenerate instead of committing to Git
+models/*.joblib
+colab_exports/models/*.joblib
